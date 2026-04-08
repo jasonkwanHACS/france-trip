@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>法國 3 日 2 夜行程｜Online 版</title>
+<style>
+:root{
+  --bg:#f5f7fb; --card:#fff; --text:#0f172a; --muted:#475569; --line:#e2e8f0;
+  --accent:#0f766e; --accent2:#1d4ed8; --radius:22px; --shadow:0 10px 28px rgba(15,23,42,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;line-height:1.56}
+a{color:var(--accent2);text-decoration:none}
+a:hover{text-decoration:underline}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:16px}
+.sticky{position:sticky;top:0;z-index:30;background:rgba(245,247,251,.92);backdrop-filter:blur(10px);margin:0 -16px 14px;padding:10px 16px;border-bottom:1px solid rgba(226,232,240,.85)}
+.nav{display:flex;gap:8px;overflow:auto}
+.nav a{white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 12px;color:var(--text);box-shadow:var(--shadow);font-size:.92rem}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0f172a 0%, #1e3a8a 48%, #0f766e 100%);border-radius:28px;color:#fff;padding:26px 20px;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%)}
+.hero h1{margin:0 0 8px;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.12}
+.hero p{margin:8px 0 0;color:rgba(255,255,255,.94)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 12px;font-size:.9rem}
+.quick{display:grid;grid-template-columns:1fr;gap:14px;margin-top:16px}
+.quick .q{background:rgba(255,255,255,.92);color:#0f172a;border-radius:18px;padding:14px 15px}
+.quick .q b{display:block;margin-bottom:4px}
+.section-title{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.18rem;margin:26px 4px 12px}
+.section-title:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.band{margin:22px 0 8px;padding:16px 18px;border-radius:20px;background:linear-gradient(135deg,#ffffff 0%, #f8fafc 100%);border:1px solid var(--line);box-shadow:var(--shadow)}
+.band h2{margin:0 0 6px;font-size:1.12rem}
+.band p{margin:0;color:var(--muted);font-size:.94rem}
+.note{background:#fff7ed;border:1px solid #fed7aa;color:#92400e;border-radius:18px;padding:14px 15px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+.two,.cards{grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:transform .18s ease, box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(15,23,42,.12)}
+.head{padding:16px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff,#f8fbff)}
+.badge{display:inline-block;background:var(--accent2);color:#fff;font-weight:700;border-radius:999px;padding:6px 10px;font-size:.82rem;margin-bottom:8px}
+.head h2,.head h3{margin:0}
+.sub{margin-top:6px;color:var(--muted);font-size:.95rem}
+.timeline{padding:10px 14px 16px}
+.item{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:12px 4px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:none}
+.item:nth-child(odd){background:linear-gradient(90deg, rgba(248,250,252,.9), rgba(255,255,255,0))}
+.time{font-weight:800;color:var(--accent2);white-space:nowrap}
+.content h4{margin:0 0 4px;font-size:1.03rem}
+.content p{margin:0;color:var(--muted)}
+.jump{margin-top:8px;font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;border-radius:999px;padding:6px 10px;font-size:.82rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 13px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.92rem;color:var(--text)}
+.btn.primary{background:var(--accent);color:#fff;border-color:transparent}
+.btn.secondary{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
+.route{margin-top:10px;background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:#334155;font-size:.92rem}
+.imgbox{border-bottom:1px solid var(--line);background:#f8fafc}
+.imgbox img{width:100%;height:220px;object-fit:cover}
+.place-body{padding:16px}
+.place-body h3{margin:0 0 6px}
+.names{color:var(--muted);font-size:.94rem;margin:0 0 8px}
+.list{margin:.45rem 0 0;padding-left:1.1rem;color:var(--muted)}
+.map{margin-top:12px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#f8fafc}
+.map iframe{display:block;width:100%;height:240px;border:0}
+.footer{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow);color:var(--muted);font-size:.9rem}
+.backtop{position:fixed;right:16px;bottom:16px;background:#0f172a;color:#fff;border-radius:999px;padding:11px 14px;box-shadow:var(--shadow);font-size:.9rem}
+@media (min-width:768px){
+  .wrap{padding:22px}
+  .quick{grid-template-columns:repeat(3,1fr)}
+  .two{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .item{grid-template-columns:110px 1fr}
+}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+  <div class="sticky">
+    <div class="nav">
+      <a href="#overview">總覽</a>
+      <a href="#day1">Day 1</a>
+      <a href="#day2">Day 2</a>
+      <a href="#day3">Day 3</a>
+      <a href="#restaurants">餐廳</a>
+      <a href="#places">景點</a>
+      <a href="#hotel">酒店</a>
+      <a href="#supplies">補給</a>
+      <a href="#charging">Leaf 充電</a>
+      <a href="#shopping">Auchan</a>
+    </div>
+  </div>
+
+  <section class="hero" id="overview">
+    <h1>法國 3 日 2 夜行程｜Online 版</h1>
+    <p>適合有網絡時使用。保留可點擊導航、內嵌地圖、清晰卡片式行程，方便 iPhone / iPad / Mac 查看與分享。</p>
+    <div class="chips">
+      <span class="chip">6 May｜Premier Inn Dover</span>
+      <span class="chip">7 May 09:10｜DFDS Dover → Calais</span>
+      <span class="chip">7–9 May｜B&B HOTEL Lille Lillenium Eurasanté</span>
+      <span class="chip">9 May 18:10｜DFDS Calais → Dover</span>
+      <span class="chip">自駕｜Nissan Leaf ZE1 62kWh</span>
+      <span class="chip">Online 版</span>
+    </div>
+    <div class="quick">
+      <div class="q"><b>Day 1</b>Calais 輕鬆 lunch＋海邊短遊＋Lille 法式晚餐</div>
+      <div class="q"><b>Day 2</b>Lillenium 早餐＋老城快閃＋DAYLISS＋Zoo</div>
+      <div class="q"><b>Day 3</b>Auchan 掃貨＋Calais 回程上船</div>
+    </div>
+  </section>
+
+  <div class="section-title">重要提醒</div>
+  <div class="grid two">
+    <div class="note"><b>8 May 是法國公眾假期。</b><br>DAYLISS 當日按假期 / weekend 價格計算，不是平日午市價。上午行程建議保持彈性。</div>
+    <div class="note"><b>此版本適合有網絡時使用。</b><br>內嵌地圖、導航按鈕、地點搜尋都可直接用；餐廳與酒店照片仍以準確資訊優先，不放不可靠圖片。</div>
+  </div>
+
+  <div class="band"><h2>逐日時間表</h2><p>以下按你已確認的酒店、船班與指定餐廳重新整理，直接照著用就可以。</p></div>
+  <div class="section-title">逐日行程</div>
+  <div class="grid">
+    <section class="card" id="day1">
+      <div class="head">
+        <div class="badge">Day 1｜7 May Thu</div>
+        <h2>Dover → Calais → Le Dauphin 午餐 → Calais 海邊短遊 → Lille → Les Marmites Lilloises</h2>
+        <div class="sub">第一日以輕鬆為主，避免太趕。</div>
+      </div>
+      <div class="timeline">
+        <div class="item"><div class="time">06:30</div><div class="content"><h4>由 Premier Inn 出發去 Dover DFDS 碼頭</h4><p>你 09:10 開船，check-in 不要壓線。</p><div class="actions"><a class="btn secondary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Premier+Inn+Folkestone+Rd+Dover+CT15+7AB">Premier Inn 地圖</a><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=DFDS+Eastern+Docks%2C+Dover+CT16+1JA">導航去 DFDS Dover</a></div></div></div>
+        <div class="item"><div class="time">09:10</div><div class="content"><h4>DFDS Dover → Calais</h4><p>抵達後直接去海邊 lunch。</p></div></div>
+        <div class="item"><div class="time">12:30</div><div class="content"><h4>午餐｜Le Dauphin</h4><p>定位是海邊 casual brasserie，適合 quick lunch。食完可直接行海邊 promenade。</p><div class="jump">相關卡片：<a href="#r-dauphin">餐廳卡</a>｜<a href="#p-calais">景點卡</a></div><div class="tags"><span class="tag">海邊位置方便</span><span class="tag">適合 quick lunch</span></div><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=Le+Dauphin+Calais+France">導航去午餐</a></div></div></div>
+        <div class="item"><div class="time">13:30</div><div class="content"><h4>Calais Beach / Seafront Promenade 短遊</h4><p>散步 20–30 分鐘就好，讓小朋友放電，之後直接去 Lille。</p><div class="jump">相關卡片：<a href="#p-calais">景點卡</a></div></div></div>
+        <div class="item"><div class="time">14:00</div><div class="content"><h4>自駕去 Lille 酒店</h4><p>Calais → B&B HOTEL Lille Lillenium Eurasanté。到酒店後 check-in、泊車、休息。</p><div class="route">建議路線：Calais Beach → A16 / A25 → 酒店。到埗後把車留在酒店會最輕鬆。</div><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=Calais+Beach+France&destination=B%26B+HOTEL+Lille+Lillenium+Eurasant%C3%A9+306+Rue+Genevi%C3%A8ve+Anthonioz+de+Gaulle+59000+Lille">導航去酒店</a></div></div></div>
+        <div class="item"><div class="time">17:30</div><div class="content"><h4>入 Lille 市中心輕鬆行</h4><p>建議車留在酒店，搭 Metro 入城。可行 Grand Place、Vieille Bourse、老城區街道。</p><div class="jump">相關卡片：<a href="#p-oldtown">景點卡</a></div></div></div>
+        <div class="item"><div class="time">19:00</div><div class="content"><h4>晚餐｜Les Marmites Lilloises</h4><p>第一晚主打法式經典：可在同一間餐廳吃到法式洋蔥湯和法國田螺。</p><div class="jump">相關卡片：<a href="#r-marmites">餐廳卡</a></div><div class="tags"><span class="tag">Soupe à l’oignon</span><span class="tag">Escargots</span><span class="tag">Lille 市中心</span></div><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=Les+Marmites+Lilloises+6+Rue+de+Pas+59800+Lille">導航去晚餐</a></div></div></div>
+      </div>
+    </section>
+
+    <section class="card" id="day2">
+      <div class="head">
+        <div class="badge">Day 2｜8 May Fri</div>
+        <h2>Lillenium 早餐及輕鬆逛 → 駕車老城快閃 → DAYLISS MARCQ → Zoo de Lille</h2>
+        <div class="sub">這天以實用、親子、時間穩陣為主。</div>
+      </div>
+      <div class="timeline">
+        <div class="item"><div class="time">08:30</div><div class="content"><h4>早餐＋Lillenium 輕鬆逛</h4><p>先在酒店旁的 Lillenium 吃早餐，再輕鬆行一會，順便補給水、零食或小朋友用品。</p><div class="jump">相關卡片：<a href="#supplies">補給卡</a>｜<a href="#hotel">酒店卡</a></div><div class="route">建議節奏：酒店早餐 / 商場 café → Lillenium 輕鬆逛 30–60 分鐘 → 回酒店取車。</div></div></div>
+        <div class="item"><div class="time">10:30</div><div class="content"><h4>駕車去 Lille 老城快閃</h4><p>之後駕車前往老城區，停留 1 小時內，簡單看看 Grand Place、Vieille Bourse 一帶即可。</p><div class="jump">相關卡片：<a href="#parking">泊車＋拍照</a>｜<a href="#p-oldtown">景點卡</a></div><div class="route">建議節奏：酒店 → Indigo Grand Place 停車場 → 老城區短停 → 直接開去 DAYLISS MARCQ。</div></div></div>
+        <div class="item"><div class="time">12:30</div><div class="content"><h4>午餐｜DAYLISS MARCQ</h4><p>你已固定要去。當日是 jour férié，會按假期 / weekend 套餐價計算。</p><div class="jump">相關卡片：<a href="#r-dayliss">餐廳卡</a></div><div class="route">建議路線：老城區 → DAYLISS MARCQ → Zoo de Lille → 酒店。Day 2 全程用車最舒服。</div><div class="tags"><span class="tag">海鮮 buffet</span><span class="tag">生蠔</span><span class="tag">假期價</span></div><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=Parking+Indigo+Grand+Place+Lille&destination=DAYLISS+MARCQ+21+Rue+Nationale+59700+Marcq-en-Baroeul">老城 → DAYLISS 導航</a></div></div></div>
+        <div class="item"><div class="time">14:30</div><div class="content"><h4>午後｜Zoo de Lille</h4><p>Lunch 後直接過去最順。適合 3 歲小朋友，行程不會太辛苦。</p><div class="jump">相關卡片：<a href="#p-zoo">景點卡</a></div><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=DAYLISS+MARCQ+21+Rue+Nationale+59700+Marcq-en-Baroeul&destination=Zoo+de+Lille">DAYLISS → Zoo 導航</a></div></div></div>
+        <div class="item"><div class="time">17:00</div><div class="content"><h4>回酒店休息 / 晚上自由活動</h4><p>可視乎體力決定：回酒店休息，或晚上再入市中心簡單行 / 食甜品。</p></div></div>
+      </div>
+    </section>
+
+    <section class="card" id="day3">
+      <div class="head">
+        <div class="badge">Day 3｜9 May Sat</div>
+        <h2>Lille 退房 → Auchan 購物 → DFDS Calais → Dover</h2>
+        <div class="sub">回程日以穩陣為主，預留夠時間購物及回碼頭 check-in。</div>
+      </div>
+      <div class="timeline">
+        <div class="item"><div class="time">08:30</div><div class="content"><h4>早餐、退房、整理行李</h4><p>如果想再在 Lille 行一陣，可留少許彈性時間；否則直接出發回 Calais。</p></div></div>
+        <div class="item"><div class="time">11:00</div><div class="content"><h4>由 Lille 出發去 Calais / Coquelles</h4><p>建議早少少出發，回程更從容。</p><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=B%26B+HOTEL+Lille+Lillenium+Eurasant%C3%A9+306+Rue+Genevi%C3%A8ve+Anthonioz+de+Gaulle+59000+Lille&destination=Auchan+Calais+Coquelles">導航去 Auchan</a></div></div></div>
+        <div class="item"><div class="time">12:30</div><div class="content"><h4>Auchan 購物</h4><p>預留充足時間買芝士、零食、飲品、手信。大型 shopping 留在這天最安全。</p><div class="jump">相關卡片：<a href="#shopping">Auchan 清單</a>｜<a href="#charging">Leaf 充電</a></div><div class="route">建議路線：酒店退房 → Auchan Calais / Coquelles → DFDS Calais terminal。</div></div></div>
+        <div class="item"><div class="time">15:45</div><div class="content"><h4>由 Auchan 去 DFDS Calais terminal</h4><p>盡量不要太遲，18:10 開船，建議約 17:00 前後到 terminal。</p><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=Auchan+Calais+Coquelles&destination=DFDS+Terminal+Car+Ferry+Gare+Maritime+Est+62100+Calais">導航去 DFDS Calais</a></div></div></div>
+        <div class="item"><div class="time">18:10</div><div class="content"><h4>DFDS Calais → Dover</h4><p>完成法國短 trip，回英國。</p></div></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="band"><h2>餐廳資訊</h2><p>餐廳部分維持準確資訊卡，不放不確定照片，避免誤導。</p></div>
+  <div class="section-title" id="restaurants">餐廳資訊卡</div>
+  <div class="grid cards">
+    <section class="card" id="r-dauphin">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/f8fafc/334155?text=Le+Dauphin" alt="Le Dauphin"></div>
+      <div class="place-body"><h3>Le Dauphin</h3><div class="names">中文：海豚餐廳｜English: Le Dauphin｜Français : Le Dauphin</div><p>Day 1 午餐。最大賣點是近 Calais Beach，食完可以即刻行 promenade。</p><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Le+Dauphin+Calais+France">Google Maps</a></div></div>
+    </section>
+    <section class="card" id="r-marmites">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/f8fafc/334155?text=Les+Marmites+Lilloises" alt="Les Marmites Lilloises"></div>
+      <div class="place-body"><h3>Les Marmites Lilloises</h3><div class="names">中文：里爾小鍋餐館｜English: Les Marmites Lilloises Bistro｜Français : Les Marmites Lilloises</div><p>Day 1 晚餐。重點是可在同一間餐廳吃到法式洋蔥湯和法國田螺。</p><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Les+Marmites+Lilloises+6+Rue+de+Pas+59800+Lille">Google Maps</a></div></div>
+    </section>
+    <section class="card" id="r-dayliss">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/f8fafc/334155?text=DAYLISS+MARCQ" alt="DAYLISS MARCQ"></div>
+      <div class="place-body"><h3>DAYLISS MARCQ</h3><div class="names">中文：Dayliss Marcq 自助餐廳｜English: Dayliss Marcq Restaurant｜Français : Dayliss le restaurant</div><p>Day 2 午餐固定地點。主打海鮮、生蠔、壽司、熱食和甜品 buffet。</p><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=DAYLISS+MARCQ+21+Rue+Nationale+59700+Marcq-en-Baroeul">Google Maps</a></div></div>
+    </section>
+  </div>
+
+  <div class="band"><h2>景點與動線</h2><p>景點保留線上地圖與簡潔圖像，方便快速辨識與點擊導航。</p></div>
+  <div class="section-title" id="places">景點卡</div>
+  <div class="grid cards">
+    <section class="card" id="p-calais">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/e0f2fe/155e75?text=Calais+Beach" alt="Calais Beach"></div>
+      <div class="place-body"><h3>Calais Beach / Seafront Promenade</h3><div class="names">中文：加萊海灘／海濱步道｜English: Calais Beach / Seafront Promenade｜Français : Plage de Calais / Front de mer</div><p>Day 1 午餐後短遊。最適合快速散步、看海、讓小朋友活動一下。</p><div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calais%20Beach%20France&output=embed"></iframe></div></div>
+    </section>
+    <section class="card" id="p-oldtown">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/e0e7ff/3730a3?text=Grand+Place+%2F+Vieille+Bourse" alt="Grand Place"></div>
+      <div class="place-body"><h3>Grand Place / Vieille Bourse</h3><div class="names">中文：里爾大廣場／舊證券交易所｜English: Grand Place / Old Stock Exchange｜Français : Grand Place / Vieille Bourse</div><p>Day 1 傍晚和 Day 2 快閃的輕鬆重點。</p><div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Vieille%20Bourse%20Lille&output=embed"></iframe></div></div>
+    </section>
+    <section class="card" id="p-zoo">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/dcfce7/166534?text=Zoo+de+Lille" alt="Zoo de Lille"></div>
+      <div class="place-body"><h3>Zoo de Lille</h3><div class="names">中文：里爾動物園｜English: Lille Zoo｜Français : Zoo de Lille</div><p>Day 2 午餐後親子重點景點，適合 3 歲小朋友。</p><div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Zoo%20de%20Lille&output=embed"></iframe></div></div>
+    </section>
+  </div>
+
+  <div class="band"><h2>酒店與補給</h2><p>把住宿、補給與附近實用資訊放在一起，旅行時更容易快速查閱。</p></div>
+  <div class="section-title" id="hotel">酒店資訊卡</div>
+  <section class="card">
+    <div class="imgbox"><img src="https://placehold.co/1200x720/f8fafc/334155?text=B%26B+HOTEL+Lille+Lillenium+Eurasante" alt="Hotel"></div>
+    <div class="place-body"><h3>B&B HOTEL Lille Lillenium Eurasanté 3 étoiles</h3><div class="names">中文：B&B 里爾 Lillenium Eurasanté 三星酒店｜English: B&B HOTEL Lille Lillenium Eurasanté 3 étoiles｜Français : B&B HOTEL Lille Lillenium Eurasanté 3 étoiles</div><p>位置在 Lille 南面，近 Lillenium 商場，去市中心可配合 Metro。</p><ul class="list"><li>地下收費停車場</li><li>Electric car charger</li><li>1.9m 高度限制</li><li>近 CHR Oscar Lambret 一帶，可接駁市中心</li></ul><div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=B%26B%20HOTEL%20Lille%20Lillenium%20Eurasant%C3%A9%20306%20Rue%20Genevi%C3%A8ve%20Anthonioz%20de%20Gaulle%2059000%20Lille&output=embed"></iframe></div></div>
+  </section>
+
+  <div class="section-title" id="supplies">酒店附近補給卡</div>
+  <div class="grid cards">
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/f3e8ff/6b21a8?text=Lillenium" alt="Lillenium"></div>
+      <div class="place-body"><h3>Lillenium 商場</h3><div class="names">中文：Lillenium 商場｜English: Lillenium Shopping Centre｜Français : Centre commercial Lillenium</div><p>酒店旁的最實用補給點。第二日早上你會在這裡吃早餐及輕鬆逛，再回酒店取車。</p><div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lillenium%20Shopping%20Centre%20Lille&output=embed"></iframe></div></div>
+    </section>
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/f5f3ff/5b21b6?text=E.Leclerc" alt="E.Leclerc"></div>
+      <div class="place-body"><h3>E.Leclerc 超市補給建議</h3><div class="names">中文：E.Leclerc｜English: E.Leclerc supermarket｜Français : E.Leclerc</div><p>商場內大型超市，適合第一日到埗後或第二日早上快速補給。</p><ul class="list"><li>建議買：水、果汁、乳酪、水果、紙巾、小朋友零食</li><li>大採購仍建議留到 Day 3 的 Auchan</li></ul></div>
+    </section>
+  </div>
+
+  <div class="section-title" id="parking">老城泊車＋最快拍照位</div>
+  <div class="grid cards">
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/ecfeff/155e75?text=Indigo+Grand+Place" alt="Parking"></div>
+      <div class="place-body"><h3>Indigo Grand Place 停車場</h3><div class="names">中文：Grand Place 地下停車場｜English: Indigo Grand Place｜Français : Parking Indigo Grand Place</div><p>Day 2 老城快閃建議使用此停車場，位置就在市中心正下方，最省時間。</p><div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Parking%20Indigo%20Grand%20Place%20Lille&output=embed"></iframe></div></div>
+    </section>
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/e0e7ff/3730a3?text=Quick+Photo+Route" alt="Photo route"></div>
+      <div class="place-body"><h3>最快拍照位路線</h3><div class="names">中文：Grand Place 快速打卡路線｜English: Quick photo route｜Français : Parcours photo rapide</div><ul class="list"><li>停車場上地面 → 直接到 Grand Place</li><li>向 Vieille Bourse 行</li><li>入內庭拍照（如開放）</li><li>回頭拍 Grand Place 廣角景</li></ul><div class="route">建議時間：10:35 → 11:20。45 分鐘已足夠。</div></div>
+    </section>
+  </div>
+
+  <div class="band"><h2>Leaf 充電與回程購物</h2><p>最後把 CHAdeMO 策略與 Auchan 清單獨立出來，回程前看一眼就夠。</p></div>
+  <div class="section-title" id="charging">Leaf 專用充電策略卡</div>
+  <div class="grid cards">
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/dbeafe/1d4ed8?text=Leaf+CHAdeMO" alt="Charging"></div>
+      <div class="place-body"><h3>CHAdeMO 策略</h3><div class="names">中文：Leaf ZE1 62kWh｜English: Leaf charging plan｜Français : Stratégie de recharge Leaf</div><p>整體距離不算長，但因為 Leaf 是 CHAdeMO，最好預先知道哪裡值得充、哪裡不值得特地去。</p><ul class="list"><li>Day 1：通常不一定要充，先到酒店</li><li>Day 2：若想安心，可在 Lille 備用點補一次</li><li>Day 3：把 Calais / Coquelles 當主補電區最穩陣</li></ul></div>
+    </section>
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/e0f2fe/0f766e?text=CHAdeMO+Backups" alt="Charging backups"></div>
+      <div class="place-body"><h3>實用建議</h3><ul class="list"><li>酒店旁 Lillenium 充電不作 Leaf 首選</li><li>Calais / Coquelles 作主力補電區</li><li>事前開 app 確認 CHAdeMO 即時狀態</li></ul><div class="actions"><a class="btn secondary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=TotalEnergies+Relais+de+l%27Epinette+91+Rue+du+Faubourg+de+B%C3%A9thune+59000+Lille">Lille 備用點</a><a class="btn secondary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Auchan+Calais+Coquelles+charging">Calais / Auchan</a></div></div>
+    </section>
+  </div>
+
+  <div class="section-title" id="shopping">回程 Auchan 必買清單卡</div>
+  <div class="grid cards">
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/f5f3ff/7c3aed?text=Auchan+Shopping+List" alt="Shopping list"></div>
+      <div class="place-body"><h3>Auchan 掃貨清單</h3><div class="names">中文：回程必買｜English: Auchan return shopping list｜Français : Liste d’achats retour</div><ul class="list"><li>冷藏類：Comté、Brie、Camembert、乳酪、奶油</li><li>零食甜品：法國餅乾、朱古力、madeleines、果醬</li><li>飲品：果汁、氣泡水、法國汽水</li><li>餐桌類：芥末、海鮮醬、沙律醬、橄欖油</li></ul></div>
+    </section>
+    <section class="card">
+      <div class="imgbox"><img src="https://placehold.co/1200x720/ede9fe/6d28d9?text=Shopping+Flow" alt="Shopping flow"></div>
+      <div class="place-body"><h3>購物節奏建議</h3><ul class="list"><li>先看冷藏品和必買品，再買零食和飲品</li><li>預留 10–15 分鐘整理車尾箱</li><li>芝士、乳酪、肉類最好放保冷袋</li><li>買完直接去碼頭最穩陣</li></ul><div class="actions"><a class="btn primary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Auchan+Calais+Coquelles">Auchan 地圖</a></div></div>
+    </section>
+  </div>
+
+  <div class="footer">這是重新整理的 online 版本：保留完整行程、可點擊導航、內嵌地圖與清晰卡片。餐廳與酒店仍採「準確資訊優先」，避免放錯圖。</div>
+</div>
+<a class="backtop" href="#top">回到頂部 ↑</a>
+</body>
+</html>
